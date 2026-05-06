@@ -1,0 +1,22 @@
+﻿{
+    "articles":  [
+
+                 ],
+    "comments":  {
+                     "total_comments":  0,
+                     "sentiment_counts":  {
+                                              "positive":  0,
+                                              "neutral":  0,
+                                              "negative":  0
+                                          },
+                     "negative_top":  [
+
+                                      ],
+                     "items":  [
+
+                               ],
+                     "negative_ratio":  0.0,
+                     "sensitive_hits":  0,
+                     "alert_level":  "safe"
+                 }
+}

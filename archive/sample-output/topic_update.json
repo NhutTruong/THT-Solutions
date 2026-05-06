@@ -1,0 +1,10 @@
+﻿{
+  "name": "Test Topic",
+  "main_keyword": "CSGT",
+  "related_keywords": ["kẹt xe","miền Tây","quốc lộ","loa kẹo kéo"],
+  "exclude_keywords": [],
+  "category": "Xã hội",
+  "description": "Topic test",
+  "is_active": true,
+  "negative_threshold": 0.3
+}

@@ -1,0 +1,103 @@
+.venv/
+venv/
+venv310/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+node_modules/
+dist/
+build/
+.vite/
+
+.env
+.env.*
+
+.DS_Store
+Thumbs.db
+.vs/
+.idea/
+
+*.zip
+*.log
+
+data/
+# Build doc sinh máy cục bộ (nếu có)
+docs/_build/
+# Tài liệu Word/Markdown dự án trong docs/ không ép commit — chỉ theo dõi ARCHITECTURE
+docs/*
+!docs/ARCHITECTURE.md
+*.db
+# SQLite WAL/SHM (thường không cần commit)
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+__pycache__/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.local
+.env.*.local
+secrets.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Alembic
+alembic.ini.bak
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+# Crawl / browser session (local only — never commit)
+facebook_storage_state.json
+**/facebook_storage_state.json
+
+# Publish exclusions
+models/
+

@@ -1,0 +1,2 @@
+# Minimal dependencies for thesis Markdown → Word export (tools/export_thesis_docx.py)
+python-docx>=1.1.0

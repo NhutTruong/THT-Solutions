@@ -1,0 +1,10 @@
+﻿{
+    "max_chars":  4000,
+    "source":  "Media",
+    "comment_limit":  30,
+    "crawl_comments":  true,
+    "urls":  [
+                 "https://tuoitre.vn/san-sang-tran-ap-toi-pham-xu-ly-buon-ban-tu-phat-tai-cho-dau-moi-lon-nhat-ca-nuoc-20260122213455016.htm"
+             ],
+    "topic_id":  9
+}

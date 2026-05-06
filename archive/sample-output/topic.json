@@ -1,0 +1,10 @@
+﻿{
+  "name": "Test Topic",
+  "main_keyword": "vnexpress",
+  "related_keywords": ["tin tức", "báo chí"],
+  "exclude_keywords": [],
+  "category": "Xã hội",
+  "description": "Topic test",
+  "is_active": true,
+  "negative_threshold": 0.3
+}

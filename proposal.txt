@@ -1,0 +1,209 @@
+TRƯỜNG KHOA HỌC MÁY TÍNH & TRÍ TUỆ NHÂN TẠOKHOA CÔNG NGHỆ THÔNG TINNgành Khoa Học Máy Tính
+ĐỀ CƯƠNG CHI TIẾT
+Tên đề tài:XÂY DỰNG HỆ THỐNG GIÁM SÁT VÀ CẢNH BÁO DƯ LUẬN TỰ ĐỘNG TRÊN MẠNG XÃ HỘI
+Tên đề tài Tiếng Anh: Automatic Social Media Public Opinion Monitoring and Alerting System
+Giảng viên hướng dẫn: Th.S Đặng Ngọc TrungĐơn vị: Khoa Công Nghệ Thông Tin
+Thời gian thực hiện: 2.5 tháng
+Ngày bắt đầu: 12/03/2026Ngày kết thúc: 15/05/2026
+Sinh viên/Nhóm thực hiện: Nhóm THT
+TT
+Họ và tên sinh viên
+Mã số sinh viên
+Số điện thoại
+Email
+Vai trò
+1
+Đỗ Xuân Nhật Trường
+28211352097
+0914140525
+winnt04@gmail.com
+Nhóm trưởng
+2
+Nguyễn Huy Hùng
+28211300177
+0355543084
+hn879970@gmail.com
+Thành viên
+3
+Phan Quốc Tuấn
+28211306292
+0832113376
+Phanq8084@gmail.com
+Thành viên
+TỔNG QUAN VỀ ĐỀ TÀI
+1.1 Mô tả đề tài
+Trong bối cảnh mạng xã hội và các nền tảng truyền thông trực tuyến phát triển mạnh mẽ, dư luận trên internet có thể lan truyền với tốc độ rất nhanh và ảnh hưởng lớn đến hình ảnh của cá nhân, tổ chức hoặc doanh nghiệp. Việc theo dõi và phân tích các phản hồi từ cộng đồng mạng trở thành một nhiệm vụ quan trọng trong quản trị truyền thông và quản lý khủng hoảng. Tuy nhiên, việc giám sát dư luận hiện nay thường được thực hiện thủ công, thông qua việc đọc và tổng hợp thông tin từ nhiều nguồn khác nhau như báo điện tử, mạng xã hội hoặc diễn đàn. Phương pháp này không chỉ tốn nhiều thời gian mà còn khó phát hiện kịp thời các xu hướng dư luận tiêu cực đang gia tăng nhanh chóng. Đề tài “Xây dựng hệ thống giám sát và cảnh báo dư luận tự động trên mạng xã hội” nhằm phát triển một nền tảng công nghệ giúp tự động hóa toàn bộ quá trình thu thập, phân tích và cảnh báo thông tin dư luận trên internet. Hệ thống cho phép người dùng nhập các nguồn dữ liệu như liên kết báo điện tử, đường dẫn fanpage hoặc các nguồn thông tin công khai trên mạng xã hội. Sau khi được cung cấp nguồn dữ liệu, hệ thống sẽ tự động thực hiện các bước bao gồm thu thập dữ liệu, làm sạch văn bản, phân tích nội dung và đánh giá cảm xúc của bài viết hoặc bình luận. Dữ liệu sau khi được xử lý sẽ được phân tích bằng các mô hình xử lý ngôn ngữ tự nhiên (Natural Language Processing – NLP) để xác định cảm xúc của nội dung, bao gồm tích cực, trung lập hoặc tiêu cực. Hệ thống cũng sẽ xác định các chủ đề chính đang được thảo luận và đo lường mức độ lan truyền của từng nội dung. Ngoài ra, hệ thống sẽ cung cấp một bảng điều khiển trực quan (dashboard) giúp người quản trị theo dõi xu hướng dư luận theo thời gian thực. Các biểu đồ thống kê sẽ thể hiện số lượng bài viết, tỷ lệ cảm xúc, các từ khóa nổi bật và mức độ thảo luận theo từng chủ đề. Một chức năng quan trọng của hệ thống là cơ chế cảnh báo tự động. Khi hệ thống phát hiện tỷ lệ nội dung tiêu cực liên quan đến một chủ đề hoặc một nguồn dữ liệu vượt quá ngưỡng đã được thiết lập, hệ thống sẽ gửi cảnh báo cho người quản trị thông qua giao diện hệ thống hoặc thông báo tự động. Bằng cách tự động hóa toàn bộ quy trình giám sát và phân tích dữ luận, hệ thống giúp các tổ chức hoặc cá nhân nhanh chóng phát hiện rủi ro truyền thông, từ đó đưa ra các quyết định kịp thời nhằm hạn chế các tác động tiêu cực từ dư luận trên internet.
+1.2 Lý do chọn đề tài
+Trong thời đại chuyển đổi số, mạng xã hội đã trở thành một kênh truyền thông quan trọng đối với cá nhân, doanh nghiệp và tổ chức. Thông tin được lan truyền nhanh chóng và có khả năng tác động mạnh đến nhận thức của cộng đồng. Chỉ trong một khoảng thời gian ngắn, một bài viết hoặc bình luận tiêu cực có thể lan rộng và gây ảnh hưởng lớn đến uy tín của một tổ chức hoặc thương hiệu.
+Hiện nay, nhiều doanh nghiệp và tổ chức vẫn thực hiện việc theo dõi dư luận bằng phương pháp thủ công, thông qua việc tìm kiếm thông tin trên các nền tảng mạng xã hội hoặc đọc các bài viết trên báo điện tử. Phương pháp này không chỉ tốn nhiều thời gian mà còn khó tổng hợp và phân tích dữ liệu một cách hệ thống.
+Việc xây dựng một hệ thống giám sát dư luận tự động sẽ giúp thu thập và phân tích dữ liệu từ nhiều nguồn khác nhau một cách nhanh chóng và hiệu quả. Hệ thống có thể phát hiện sớm các xu hướng dư luận tiêu cực, từ đó giúp người quản trị đưa ra các biện pháp xử lý kịp thời.
+Ngoài ra, sự phát triển của các công nghệ trí tuệ nhân tạo và xử lý ngôn ngữ tự nhiên đã tạo điều kiện thuận lợi cho việc phân tích nội dung văn bản trên internet. Các mô hình học máy hiện đại có thể phân tích cảm xúc, phân loại chủ đề và trích xuất thông tin quan trọng từ dữ liệu văn bản.
+Vì những lý do trên, việc nghiên cứu và phát triển một hệ thống giám sát và cảnh báo dư luận tự động trên mạng xã hội là cần thiết và có ý nghĩa thực tiễn cao trong lĩnh vực quản trị truyền thông và phân tích dữ liệu.
+1.3 Mục tiêu của đề tài
+Mục tiêu chính của đề tài là xây dựng một hệ thống phần mềm có khả năng tự động thu thập, phân tích và giám sát dư luận trên mạng xã hội và các nguồn thông tin trực tuyến.
+Các mục tiêu cụ thể bao gồm:
+Xây dựng hệ thống cho phép người dùng nhập các nguồn dữ liệu như đường dẫn bài báo, fanpage hoặc các nguồn thông tin công khai trên internet.
+Phát triển module thu thập dữ liệu tự động nhằm lấy thông tin từ các nguồn đã được cung cấp.
+Xây dựng pipeline xử lý dữ liệu bao gồm các bước: thu thập dữ liệu, tiền xử lý văn bản, phân tích cảm xúc và phân loại nội dung.
+Áp dụng các mô hình xử lý ngôn ngữ tự nhiên để phân tích cảm xúc của bài viết và bình luận.
+Thiết kế hệ thống dashboard giúp hiển thị trực quan các chỉ số như số lượng bài viết, tỷ lệ cảm xúc và xu hướng dư luận theo thời gian.
+Phát triển cơ chế cảnh báo tự động khi phát hiện nội dung tiêu cực vượt quá ngưỡng cho phép.
+Xây dựng hệ thống có khả năng mở rộng để tích hợp thêm nhiều nguồn dữ liệu và các mô hình phân tích nâng cao trong tương lai.
+1.4 Tính mới của đề tài
+Đề tài đề xuất xây dựng một hệ thống giám sát và cảnh báo dư luận được tự động hóa gần như toàn bộ quy trình từ thu thập dữ liệu đến phân tích và cảnh báo. So với các phương pháp giám sát truyền thông truyền thống thường dựa vào việc theo dõi thủ công, hệ thống trong đề tài mang lại một số điểm mới đáng chú ý.
+Thứ nhất, hệ thống hỗ trợ cơ chế thu thập dữ liệu tự động từ nhiều nguồn thông tin khác nhau trên internet. Người dùng chỉ cần cung cấp đường dẫn của một trang báo điện tử, một bài viết cụ thể hoặc liên kết fanpage trên mạng xã hội. Sau khi nhận được đường dẫn, hệ thống sẽ tự động thực hiện việc thu thập dữ liệu từ nguồn đó mà không cần thao tác thủ công bổ sung. Điều này giúp giảm đáng kể thời gian và công sức trong việc tổng hợp thông tin.
+Thứ hai, hệ thống xây dựng một pipeline xử lý dữ liệu hoàn chỉnh bao gồm các bước: thu thập dữ liệu, tiền xử lý văn bản, phân tích cảm xúc và phân loại nội dung. Pipeline này cho phép hệ thống tự động xử lý khối lượng lớn dữ liệu văn bản từ nhiều nguồn khác nhau.
+Thứ ba, đề tài áp dụng các kỹ thuật xử lý ngôn ngữ tự nhiên để phân tích nội dung tiếng Việt. Hệ thống sử dụng các mô hình phân tích cảm xúc nhằm xác định thái độ của người dùng đối với một chủ đề cụ thể, từ đó phân loại nội dung thành các nhóm cảm xúc như tích cực, trung lập và tiêu cực.
+Thứ tư, hệ thống có khả năng phát hiện xu hướng dư luận và gửi cảnh báo tự động. Khi hệ thống phát hiện tỷ lệ nội dung tiêu cực liên quan đến một chủ đề hoặc một nguồn thông tin vượt quá ngưỡng đã được thiết lập trước, hệ thống sẽ tạo cảnh báo cho người quản trị. Điều này giúp phát hiện sớm các rủi ro truyền thông và hỗ trợ quá trình ra quyết định.
+Thứ năm, hệ thống cung cấp dashboard trực quan giúp người dùng dễ dàng theo dõi tình hình dư luận theo thời gian thực. Các biểu đồ thống kê và bảng tổng hợp dữ liệu giúp người quản trị nắm bắt nhanh các xu hướng đang diễn ra trên mạng xã hội.
+Nhờ các đặc điểm trên, hệ thống không chỉ đóng vai trò là một công cụ giám sát thông tin mà còn là một nền tảng hỗ trợ phân tích dữ liệu truyền thông một cách hiệu quả.
+1.5 Tính ứng dụng của đề tài
+Hệ thống giám sát và cảnh báo dư luận trên mạng xã hội có nhiều ứng dụng thực tiễn trong nhiều lĩnh vực khác nhau.
+Đối với doanh nghiệp và thương hiệu, hệ thống giúp theo dõi các phản hồi của khách hàng trên mạng xã hội và các trang báo điện tử. Thông qua việc phân tích cảm xúc và phát hiện xu hướng dư luận, doanh nghiệp có thể đánh giá mức độ hài lòng của khách hàng cũng như phát hiện sớm các phản hồi tiêu cực liên quan đến sản phẩm hoặc dịch vụ.
+Đối với các tổ chức truyền thông hoặc cơ quan quản lý, hệ thống giúp theo dõi các chủ đề đang được thảo luận trên internet và phát hiện các thông tin có khả năng gây ảnh hưởng lớn đến dư luận xã hội. Điều này hỗ trợ quá trình phân tích thông tin và đưa ra các phản hồi phù hợp.
+Ngoài ra, hệ thống cũng có thể được sử dụng trong lĩnh vực nghiên cứu dữ liệu xã hội. Các nhà nghiên cứu có thể sử dụng dữ liệu thu thập được từ hệ thống để phân tích xu hướng thảo luận của cộng đồng mạng đối với các sự kiện hoặc vấn đề xã hội.
+Trong tương lai, hệ thống có thể được mở rộng để tích hợp thêm nhiều nguồn dữ liệu khác nhau, đồng thời áp dụng các mô hình trí tuệ nhân tạo tiên tiến nhằm nâng cao độ chính xác của quá trình phân tích nội dung.
+Để xây dựng hệ thống giám sát và cảnh báo dư luận trên mạng xã hội, đề tài sẽ được thực hiện theo các bước chính sau:
+Bước 1: Khảo sát và thu thập yêu cầuNhóm nghiên cứu tiến hành khảo sát các phương pháp giám sát dư luận hiện nay và xác định các yêu cầu chức năng cũng như phi chức năng của hệ thống.
+Bước 2: Thiết kế kiến trúc hệ thốngDựa trên các yêu cầu đã xác định, nhóm tiến hành thiết kế kiến trúc tổng thể của hệ thống bao gồm các thành phần như module thu thập dữ liệu, module xử lý dữ liệu, module phân tích cảm xúc và hệ thống hiển thị dashboard.
+Bước 3: Xây dựng module thu thập dữ liệuPhát triển các công cụ thu thập dữ liệu từ các nguồn thông tin như báo điện tử, mạng xã hội và các trang web công khai. Module này sẽ tự động trích xuất nội dung bài viết, tiêu đề và bình luận liên quan.
+Bước 4: Xây dựng module xử lý dữ liệuThực hiện các bước tiền xử lý văn bản như loại bỏ ký tự đặc biệt, chuẩn hóa văn bản và tách từ. Quá trình này giúp dữ liệu phù hợp với các mô hình phân tích ngôn ngữ tự nhiên.
+Bước 5: Xây dựng module phân tích cảm xúcÁp dụng các mô hình học máy hoặc các mô hình ngôn ngữ để phân tích cảm xúc của văn bản. Kết quả phân tích sẽ được phân loại thành các nhóm cảm xúc khác nhau.
+Bước 6: Phát triển giao diện dashboardThiết kế giao diện web hiển thị các biểu đồ thống kê, danh sách bài viết và các cảnh báo liên quan đến dư luận.
+Bước 7: Tích hợp hệ thống cảnh báoXây dựng cơ chế cảnh báo tự động khi hệ thống phát hiện các dấu hiệu dư luận tiêu cực hoặc các xu hướng bất thường.
+Bước 8: Kiểm thử và đánh giá hệ thốngThực hiện kiểm thử hệ thống để đảm bảo các chức năng hoạt động ổn định và đáp ứng các yêu cầu đã đặt ra.
+CÁC NỘI DUNG THỰC HIỆN
+Nội dung nghiên cứu chính
+Đề tài tập trung nghiên cứu và xây dựng một hệ thống giám sát và cảnh báo dư luận tự động từ các nguồn dữ liệu trực tuyến. Hệ thống sẽ cho phép người dùng cung cấp các nguồn dữ liệu như đường dẫn bài báo, fanpage hoặc các trang web công khai. Sau khi nhận được nguồn dữ liệu, hệ thống sẽ tự động thu thập nội dung, xử lý văn bản và thực hiện phân tích cảm xúc nhằm phát hiện xu hướng dư luận.
+Các nội dung nghiên cứu chính của đề tài bao gồm:
+Nghiên cứu các phương pháp thu thập dữ liệu từ các nguồn thông tin trực tuyến như báo điện tử và mạng xã hội.
+Nghiên cứu các kỹ thuật tiền xử lý văn bản tiếng Việt nhằm chuẩn hóa dữ liệu trước khi phân tích.
+Nghiên cứu và áp dụng các mô hình xử lý ngôn ngữ tự nhiên để phân tích cảm xúc của nội dung văn bản.
+Xây dựng cơ chế phát hiện và cảnh báo khi hệ thống phát hiện xu hướng dư luận tiêu cực.
+Thiết kế giao diện dashboard trực quan để hiển thị các dữ liệu thống kê và xu hướng dư luận.
+Đánh giá hiệu quả của hệ thống thông qua các chỉ số thống kê và kết quả phân tích.
+Kiến trúc tổng thể của hệ thống
+Hệ thống được thiết kế theo mô hình kiến trúc client-server, trong đó frontend đảm nhiệm việc hiển thị giao diện người dùng và backend chịu trách nhiệm xử lý dữ liệu, phân tích nội dung và quản lý cơ sở dữ liệu.
+Hệ thống bao gồm các thành phần chính sau:
+FrontendGiao diện web cho phép người dùng nhập các nguồn dữ liệu cần giám sát, theo dõi dashboard thống kê và nhận các cảnh báo liên quan đến dư luận.
+BackendXử lý các yêu cầu từ frontend, quản lý dữ liệu, thực hiện thu thập thông tin từ các nguồn dữ liệu và điều phối các module phân tích nội dung.
+Crawler ModuleModule thu thập dữ liệu từ các nguồn như báo điện tử, blog hoặc fanpage. Module này có nhiệm vụ truy cập vào các đường dẫn được cung cấp và trích xuất nội dung văn bản từ các trang web.
+Data Processing ModuleModule xử lý dữ liệu bao gồm các bước làm sạch văn bản, chuẩn hóa nội dung và chuẩn bị dữ liệu cho quá trình phân tích.
+Sentiment Analysis ModuleModule phân tích cảm xúc của văn bản dựa trên các mô hình xử lý ngôn ngữ tự nhiên.
+Alert ModuleModule phát hiện các xu hướng dư luận tiêu cực và gửi cảnh báo đến người dùng khi vượt quá ngưỡng đã được thiết lập.
+DatabaseLưu trữ dữ liệu bài viết, kết quả phân tích cảm xúc, thông tin chủ đề và dữ liệu thống kê.
+Pipeline xử lý dữ liệu của hệ thống
+Hệ thống hoạt động dựa trên một pipeline xử lý dữ liệu tự động bao gồm nhiều bước liên tiếp. Khi người dùng cung cấp một nguồn dữ liệu như đường dẫn bài báo hoặc fanpage, hệ thống sẽ thực hiện quy trình xử lý như sau:
+Bước 1: Nhập nguồn dữ liệuNgười dùng nhập đường dẫn của trang báo điện tử hoặc fanpage cần theo dõi.
+Bước 2: Thu thập dữ liệuHệ thống crawler tự động truy cập vào nguồn dữ liệu và trích xuất nội dung bài viết hoặc các bài đăng liên quan.
+Bước 3: Tiền xử lý văn bảnDữ liệu văn bản được làm sạch bằng cách loại bỏ ký tự đặc biệt, chuẩn hóa chữ viết và tách từ.
+Bước 4: Phân tích cảm xúcHệ thống áp dụng mô hình NLP để phân tích cảm xúc của văn bản và phân loại nội dung thành các nhóm cảm xúc.
+Bước 5: Phân loại chủ đềHệ thống xác định các chủ đề chính được đề cập trong nội dung và nhóm các bài viết có liên quan.
+Bước 6: Thống kê dữ liệuHệ thống tổng hợp dữ liệu và tạo các chỉ số thống kê về số lượng bài viết, tỉ lệ cảm xúc và mức độ thảo luận.
+Bước 7: Hiển thị dashboardCác kết quả phân tích được hiển thị dưới dạng biểu đồ và bảng thống kê trên dashboard.
+Bước 8: Cảnh báo dư luậnNếu hệ thống phát hiện tỉ lệ nội dung tiêu cực vượt quá ngưỡng đã thiết lập, hệ thống sẽ gửi cảnh báo cho người quản trị.
+Công nghệ và phương pháp lựa chọn
+Để xây dựng hệ thống giám sát dư luận tự động, đề tài sử dụng các công nghệ và công cụ sau:
+BackendFastAPI được sử dụng để xây dựng hệ thống backend do có hiệu năng cao và khả năng xử lý các tác vụ bất đồng bộ.
+FrontendReactJS được sử dụng để phát triển giao diện người dùng nhằm tạo ra trải nghiệm sử dụng trực quan và linh hoạt.
+Cơ sở dữ liệuPostgreSQL được sử dụng để lưu trữ dữ liệu bài viết, kết quả phân tích và các thông tin thống kê.
+Công nghệ thu thập dữ liệuCác công cụ crawl dữ liệu được sử dụng để thu thập nội dung từ các trang web và mạng xã hội.
+Công nghệ xử lý ngôn ngữ tự nhiênCác mô hình NLP như PhoBERT hoặc XLM-R được sử dụng để phân tích cảm xúc của văn bản tiếng Việt.
+Framework giao diệnTailwind CSS được sử dụng để xây dựng giao diện web hiện đại và dễ sử dụng.
+Chức năng của hệ thống
+Hệ thống giám sát dư luận bao gồm các chức năng chính sau:
+Quản lý nguồn dữ liệuCho phép người dùng thêm hoặc xóa các nguồn dữ liệu như link báo hoặc fanpage cần theo dõi.
+Thu thập dữ liệu tự độngHệ thống tự động thu thập nội dung từ các nguồn dữ liệu đã được cung cấp.
+Phân tích cảm xúcPhân tích nội dung bài viết và xác định cảm xúc của văn bản.
+Phân loại chủ đềXác định các chủ đề chính được thảo luận trong dữ liệu.
+Thống kê dữ liệuHiển thị các biểu đồ thống kê về số lượng bài viết, tỉ lệ cảm xúc và xu hướng dư luận.
+Cảnh báo dư luậnGửi cảnh báo khi phát hiện các dấu hiệu dư luận tiêu cực hoặc các xu hướng bất thường.
+Báo cáo dữ liệuCho phép xuất dữ liệu phân tích dưới dạng báo cáo.
+Yêu cầu phi chức năng
+Ngoài các chức năng chính, hệ thống cần đáp ứng các yêu cầu phi chức năng sau:
+Hiệu năngHệ thống phải có khả năng xử lý một lượng lớn dữ liệu từ nhiều nguồn khác nhau.
+Khả năng mở rộngHệ thống cần được thiết kế để có thể mở rộng thêm các nguồn dữ liệu và các mô hình phân tích trong tương lai.
+Bảo mậtHệ thống cần đảm bảo bảo mật dữ liệu và kiểm soát quyền truy cập của người dùng.
+Khả năng sử dụngGiao diện hệ thống cần thân thiện và dễ sử dụng đối với người dùng.
+LỘ TRÌNH THỰC HIỆN VÀ CÁC MỐC THỜI GIAN DỰ KIẾN (THEO THÁNG)
+No.
+Tiến trình
+Thời gian
+Bắt đầu
+Kết thúc
+1
+Khảo sát và thu thập yêu cầu
+4 ngày
+12/03/2026
+16/03/2026
+2
+Thiết kế kiến trúc hệ thống và cơ sở dữ liệu
+6 ngày
+17/03/2026
+23/03/2026
+3
+Xây dựng module thu thập dữ liệu (Crawler)
+10 ngày
+24/03/2026
+02/04/2026
+4
+Phát triển backend và API xử lý dữ liệu
+7 ngày
+03/04/2026
+10/04/2026
+5
+Phát triển frontend và giao diện dashboard
+14 ngày
+11/04/2026
+25/04/2026
+6
+Tích hợp module NLP và phân tích cảm xúc
+7 ngày
+26/04/2026
+02/05/2026
+7
+Xây dựng hệ thống cảnh báo tự động
+3 ngày
+03/05/2026
+05/05/2026
+8
+Kiểm thử hệ thống và tối ưu hiệu năng
+5 ngày
+06/05/2026
+10/05/2026
+9
+Hoàn thiện báo cáo và chuẩn bị bảo vệ
+5 ngày
+11/05/2026
+15/05/2026
+Để đảm bảo tiến độ thực hiện và hoàn thành đề tài đúng thời gian, nhóm nghiên cứu xây dựng kế hoạch triển khai hệ thống theo các giai đoạn cụ thể. Mỗi giai đoạn tập trung vào một nhiệm vụ chính nhằm đảm bảo quá trình phát triển hệ thống diễn ra có tổ chức và hiệu quả.
+Mô tả các giai đoạn chính:
+Giai đoạn khảo sát và phân tích yêu cầuTrong giai đoạn này, nhóm tiến hành nghiên cứu các hệ thống giám sát truyền thông hiện có, khảo sát nhu cầu thực tế và xác định các yêu cầu chức năng cũng như phi chức năng của hệ thống.
+Giai đoạn thiết kế hệ thốngNhóm tiến hành thiết kế kiến trúc tổng thể của hệ thống, bao gồm cấu trúc các module, thiết kế cơ sở dữ liệu và xác định quy trình xử lý dữ liệu.
+Giai đoạn phát triển hệ thốngĐây là giai đoạn quan trọng nhất của dự án, bao gồm việc xây dựng module crawler, phát triển backend, xây dựng giao diện frontend và tích hợp các mô hình phân tích dữ liệu.
+Giai đoạn tích hợp và kiểm thửSau khi các module chính được hoàn thiện, nhóm tiến hành tích hợp hệ thống và kiểm thử toàn bộ chức năng nhằm đảm bảo hệ thống hoạt động ổn định.
+Giai đoạn hoàn thiện báo cáoTrong giai đoạn cuối, nhóm tiến hành tổng hợp kết quả nghiên cứu, hoàn thiện tài liệu báo cáo và chuẩn bị cho quá trình bảo vệ đồ án.
+PHẠM VI VÀ GIỚI HẠN
+Phạm vi nghiên cứu
+Đề tài tập trung vào việc xây dựng hệ thống giám sát dư luận từ các nguồn dữ liệu công khai trên internet. Hệ thống sẽ thu thập dữ liệu từ các trang báo điện tử, blog hoặc fanpage công khai trên mạng xã hội.
+Hệ thống thực hiện phân tích cảm xúc của nội dung văn bản tiếng Việt và phát hiện các xu hướng dư luận liên quan đến các chủ đề được theo dõi.
+Các chức năng chính của hệ thống bao gồm thu thập dữ liệu, xử lý văn bản, phân tích cảm xúc, thống kê dữ liệu và gửi cảnh báo khi phát hiện xu hướng dư luận tiêu cực.
+Giới hạn của đề tài
+Do hạn chế về thời gian và nguồn lực, hệ thống chỉ tập trung vào các nguồn dữ liệu công khai trên internet và chưa xử lý đầy đủ các nội dung đa phương tiện như hình ảnh hoặc video.
+Ngoài ra, các mô hình phân tích cảm xúc có thể chưa xử lý hoàn toàn chính xác các trường hợp đặc biệt như mỉa mai, châm biếm hoặc các câu có ngữ cảnh phức tạp.
+Hệ thống cũng có thể bị giới hạn bởi tần suất thu thập dữ liệu từ một số nguồn nhất định do các chính sách truy cập của trang web.
+KẾT QUẢ ĐẦU RA
+Sản phẩm cuối cùng của đề tài bao gồm:
+Website giám sát dư luậnMột hệ thống web cho phép người dùng theo dõi dư luận từ các nguồn dữ liệu trực tuyến thông qua giao diện dashboard trực quan.
+Hệ thống thu thập dữ liệu tự độngModule crawler có khả năng tự động thu thập dữ liệu từ các trang báo điện tử hoặc fanpage khi người dùng cung cấp đường dẫn.
+Hệ thống phân tích cảm xúcModule phân tích cảm xúc có khả năng đánh giá thái độ của nội dung văn bản và phân loại thành các nhóm cảm xúc khác nhau.
+Dashboard thống kêGiao diện hiển thị các biểu đồ và bảng thống kê giúp người dùng theo dõi xu hướng dư luận theo thời gian.
+Hệ thống cảnh báo tự độngCơ chế phát hiện và cảnh báo khi hệ thống phát hiện tỷ lệ nội dung tiêu cực vượt quá ngưỡng đã được thiết lập.
+Giải pháp kỹ thuật
+Hệ thống được xây dựng theo mô hình kiến trúc client-server, trong đó backend được phát triển bằng FastAPI và frontend được xây dựng bằng ReactJS.
+Cơ sở dữ liệu PostgreSQL được sử dụng để lưu trữ dữ liệu bài viết và kết quả phân tích.
+Các mô hình xử lý ngôn ngữ tự nhiên được áp dụng để phân tích cảm xúc của văn bản tiếng Việt.
+Hệ thống crawler được sử dụng để thu thập dữ liệu từ các nguồn thông tin trực tuyến.
+Xác nhận của Đại diện nhóm
+Giảng Viên Hướng Dẫnthực hiện đề tài
+(Ký và ghi rõ họ tên)(Ký và ghi rõ họ tên)
